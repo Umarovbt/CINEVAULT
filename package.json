@@ -1,0 +1,1 @@
+{"name":"cinevault","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview","test":"playwright test","posters":"node --env-file-if-exists=.env scripts/posters.mjs"},"dependencies":{"lucide-react":"0.468.0","react":"19.1.1","react-dom":"19.1.1"},"devDependencies":{"@playwright/test":"1.56.1","vite":"8.4.0"}}
